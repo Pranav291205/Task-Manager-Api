@@ -1,4 +1,7 @@
 package com.example.task.manager.repository;
 
-public class TaskRepository {
+import com.example.task.manager.entity.Task;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface TaskRepository extends JpaRepository<Task,Long> {
 }
